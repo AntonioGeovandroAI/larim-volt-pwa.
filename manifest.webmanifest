@@ -1,8 +1,9 @@
+
 {
   "id": "/",
-  "name": "LARIM VOLT — Serviços Elétricos",
+  "name": "LARIM VOLT – Serviços Elétricos",
   "short_name": "LARIM VOLT",
-  "description": "Orçamentos de serviços elétricos residenciais, prediais e comerciais.",
+  "description": "Orçamentos de serviços elétricos residenciais e profissionais.",
   "lang": "pt-BR",
   "start_url": "/",
   "scope": "/",
