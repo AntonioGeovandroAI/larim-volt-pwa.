@@ -1,0 +1,16 @@
+LARIM VOLT — pacote preparado para PWA e geração do pacote Android
+
+O que contém:
+- index.html: aplicativo atual com metadados PWA e registro do service worker
+- manifest.webmanifest: nome, cores, modo de exibição e ícones
+- sw.js: cache básico para carregamento e suporte offline do shell
+- icons/: ícones Android 192x192 e 512x512
+
+PRÓXIMOS PASSOS:
+1. Publique o conteúdo desta pasta no MESMO projeto Vercel do domínio larimvoltprofissionalvercel.vercel.app.
+2. Depois que a publicação estiver concluída, abra https://www.pwabuilder.com/ no computador ou celular.
+3. Informe https://larimvoltprofissionalvercel.vercel.app/ e toque em Start.
+4. Selecione Build My PWA > Android e gere o pacote de teste/instalação disponível.
+5. Guarde com segurança qualquer chave de assinatura gerada. Ela será necessária para futuras atualizações com a mesma identidade Android.
+
+Observação: este ZIP NÃO é um APK. Ele prepara o site para ser analisado e empacotado pelo PWABuilder. O APK só existe depois da geração/compilação no serviço.
